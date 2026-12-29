@@ -67,7 +67,7 @@ export default function TripDetailPage() {
   const reviewed = reviewedTrips.includes(trip.id);
 
   const share = async () => {
-    const data = { title: "FleetGuard · Trajeto", text: `${trip.driver} — ${trip.from} → ${trip.to}`, url: window.location.href };
+    const data = { title: "RastrIA · Trajeto", text: `${trip.driver} — ${trip.from} → ${trip.to}`, url: window.location.href };
     try {
       if (navigator.share) await navigator.share(data);
       else await navigator.clipboard.writeText(data.url);

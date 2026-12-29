@@ -12,7 +12,7 @@ export default function LoginPage() {
   const { hydrated, authed, login } = useStore();
   const router = useRouter();
   const [email, setEmail] = useState(CURRENT_USER.login);
-  const [pw, setPw] = useState("fleetguard");
+  const [pw, setPw] = useState("rastria");
   const [showPw, setShowPw] = useState(false);
   const [loading, setLoading] = useState(false);
 
@@ -40,7 +40,7 @@ export default function LoginPage() {
               <ShieldCheck size={22} strokeWidth={2.2} />
             </div>
             <div>
-              <div className={styles.brandName}>FleetGuard</div>
+              <div className={styles.brandName}>RastrIA</div>
               <div className={styles.brandTag}>Controle de frota corporativa</div>
             </div>
           </div>
@@ -117,7 +117,7 @@ export default function LoginPage() {
 
         <div className={styles.footer}>
           <Link href="/produto" className="link-btn">
-            Conheça o FleetGuard →
+            Conheça o RastrIA →
           </Link>
           <div style={{ marginTop: 8 }}>
             v2.4.1 · Cliente: <span className="mono">PIROZZI LOG</span>
