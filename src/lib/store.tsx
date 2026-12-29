@@ -49,7 +49,7 @@ interface Store extends PersistedState {
   markReviewed: (tripId: string) => void;
 }
 
-const STORAGE_KEY = "fleetguard:v1";
+const STORAGE_KEY = "rastria:v1";
 const DISTANCE_TICK_MS = 1500;
 
 function seedState(): PersistedState {

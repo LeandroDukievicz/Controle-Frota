@@ -1,4 +1,4 @@
-# FleetGuard — Controle de Frota
+# RastrIA — Controle de Frota
 
 App web mobile para controle de frota corporativa: check-out e check-in de veículos com foto e justificativa, mapa ao vivo, histórico de trajetos com resumo por IA, alertas e painel do gestor.
 

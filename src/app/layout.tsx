@@ -7,9 +7,9 @@ const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700", "
 const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["500", "600"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: "FleetGuard",
+  title: "RastrIA",
   description: "Controle de frota corporativa",
-  appleWebApp: { capable: true, title: "FleetGuard", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: "RastrIA", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
@@ -23,7 +23,7 @@ export const viewport: Viewport = {
 };
 
 // Applies the saved theme before first paint to avoid a light→dark flash.
-const themeScript = `try{var s=JSON.parse(localStorage.getItem("fleetguard:v1")||"{}");if(s.dark)document.documentElement.classList.add("theme-dark")}catch(e){}`;
+const themeScript = `try{var s=JSON.parse(localStorage.getItem("rastria:v1")||"{}");if(s.dark)document.documentElement.classList.add("theme-dark")}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

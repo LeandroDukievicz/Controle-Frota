@@ -106,7 +106,7 @@ const FEATURES: { icon: LucideIcon; title: string; text: string }[] = [
 const FAQ: { q: string; a: string }[] = [
   {
     q: "Preciso instalar algum aplicativo?",
-    a: "Não. O FleetGuard roda no navegador do celular. Para acesso rápido, use “Adicionar à tela inicial” e ele abre como um app.",
+    a: "Não. O RastrIA roda no navegador do celular. Para acesso rápido, use “Adicionar à tela inicial” e ele abre como um app.",
   },
   {
     q: "O que o motorista precisa fazer no dia a dia?",
@@ -118,7 +118,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Como funciona o resumo por IA?",
-    a: "Ao fim de cada trajeto, o FleetGuard compara o destino informado com a rota percorrida, identifica paradas não previstas, picos de velocidade e consumo, e gera um resumo curto. O gestor pode marcar o trajeto como revisado.",
+    a: "Ao fim de cada trajeto, o RastrIA compara o destino informado com a rota percorrida, identifica paradas não previstas, picos de velocidade e consumo, e gera um resumo curto. O gestor pode marcar o trajeto como revisado.",
   },
   {
     q: "Posso testar agora?",
@@ -194,7 +194,7 @@ export function ProductLanding() {
             <span className={styles.brandLogo}>
               <ShieldCheck size={18} strokeWidth={2.2} />
             </span>
-            FleetGuard
+            RastrIA
           </a>
           <nav className={styles.navLinks} aria-label="Seções">
             <a href="#por-que">Por quê</a>
@@ -224,7 +224,7 @@ export function ProductLanding() {
 
       <footer className={styles.footer}>
         <span>
-          <strong>FleetGuard</strong> · Controle de frota corporativa
+          <strong>RastrIA</strong> · Controle de frota corporativa
         </span>
         <span className={styles.footerMuted}>Protótipo · dados fictícios</span>
       </footer>
@@ -246,7 +246,7 @@ function Hero() {
             Saiba onde está cada veículo da frota — <span className={styles.accent}>e por quê.</span>
           </h1>
           <p className={styles.heroLead}>
-            O FleetGuard troca a chave na gaveta e a planilha de quilometragem por um fluxo simples no celular: o
+            O RastrIA troca a chave na gaveta e a planilha de quilometragem por um fluxo simples no celular: o
             motorista justifica a saída, o gestor acompanha ao vivo e a IA aponta o que fugiu do combinado.
           </p>
           <div className={styles.heroCtas}>
@@ -315,7 +315,7 @@ function WhySection() {
         <SectionTitle
           eyebrow="Por que usar"
           title="O carro da empresa não pode ser uma caixa-preta"
-          lead="Sem controle, o custo da frota aparece só no fim do mês — em combustível, multas e avarias sem dono. O FleetGuard resolve isso na origem: no momento em que a chave é retirada."
+          lead="Sem controle, o custo da frota aparece só no fim do mês — em combustível, multas e avarias sem dono. O RastrIA resolve isso na origem: no momento em que a chave é retirada."
         />
         <div className={styles.problemGrid}>
           {PROBLEMS.map((p, i) => (
@@ -490,7 +490,7 @@ function FinalCta() {
       <div className={styles.container}>
         <Reveal>
           <div className={styles.finalCta}>
-            <h2>Veja o FleetGuard funcionando</h2>
+            <h2>Veja o RastrIA funcionando</h2>
             <p>O protótipo já vem com um cenário real: um veículo em uso, alertas ativos e trajetos analisados pela IA.</p>
             <Link href="/login" className={"btn tap " + styles.finalBtn}>
               Abrir o protótipo <ArrowRight size={18} strokeWidth={2} />
@@ -553,7 +553,7 @@ function MockLogin() {
           <ShieldCheck size={16} strokeWidth={2.2} />
         </span>
         <div>
-          <div style={{ fontWeight: 800 }}>FleetGuard</div>
+          <div style={{ fontWeight: 800 }}>RastrIA</div>
           <div className={styles.mSub}>Controle de frota corporativa</div>
         </div>
       </div>
